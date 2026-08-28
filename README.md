@@ -1,4 +1,4 @@
-# Merhaba, ben [Adınız Soyadınız] 👋
+# Merhaba, ben [Fatih Özsat] 👋
 
 Mekatronik Mühendisiyim ve **gömülü sistemler** ile **yazılım geliştirme** alanlarında çalışıyorum. Donanım ve yazılımın kesiştiği noktada üretmeyi seviyorum; mikrodenetleyicilerden IoT sistemlerine uzanan projelerle kendimi geliştiriyorum.
 
@@ -20,7 +20,7 @@ Mekatronik Mühendisiyim ve **gömülü sistemler** ile **yazılım geliştirme*
 
 ## 📫 Bana Ulaşın
 - LinkedIn: [linkedin.com/in/kullaniciadi](https://linkedin.com/in/kullaniciadi)
-- E-posta: eposta@ornek.com
+- E-posta: fatihozsat15@gmail.com
 
 ---
 ⭐️ Yeni mezun bir Mekatronik Mühendisi olarak embedded systems, IoT ve yazılım alanlarında fırsatlara açığım.
