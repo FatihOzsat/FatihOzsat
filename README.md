@@ -1,16 +1,23 @@
-## Hi there 👋
+Merhaba, ben [Fatih Özsat] 👋
 
-<!--
-**FatihOzsat/FatihOzsat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mekatronik Mühendisiyim ve gömülü sistemler ile yazılım geliştirme alanlarında çalışıyorum. Donanım ve yazılımın kesiştiği noktada üretmeyi seviyorum; mikrodenetleyicilerden IoT sistemlerine uzanan projelerle kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+🔧 İlgi Alanlarım
+Gömülü sistemler (embedded systems)
+IoT ve sensör tabanlı sistemler
+Gerçek zamanlı sistemler / RTOS
+Yazılım geliştirme
+🛠️ Teknolojiler
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C C++ Python STM32 ESP32 Arduino FreeRTOS Git Linux
+
+<!-- Kullanmadığınız teknolojileri silin, kullandığınız başka teknolojileri ekleyin -->
+🚀 Öne Çıkan Projeler
+Proje Adı — Projenin kısa açıklaması (1 cümle)
+Proje Adı — Projenin kısa açıklaması (1 cümle)
+Proje Adı — Projenin kısa açıklaması (1 cümle)
+📫 Bana Ulaşın
+LinkedIn: linkedin.com/in/kullaniciadi
+E-posta: fatihozsat15@gmai.com
+
+⭐️ Yeni mezun bir Mekatronik Mühendisi olarak embedded systems, IoT ve yazılım alanlarında fırsatlara açığım.
