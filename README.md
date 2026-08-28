@@ -1,23 +1,26 @@
-Merhaba, ben [Fatih Özsat] 👋
+# Merhaba, ben [Adınız Soyadınız] 👋
 
-Mekatronik Mühendisiyim ve gömülü sistemler ile yazılım geliştirme alanlarında çalışıyorum. Donanım ve yazılımın kesiştiği noktada üretmeyi seviyorum; mikrodenetleyicilerden IoT sistemlerine uzanan projelerle kendimi geliştiriyorum.
+Mekatronik Mühendisiyim ve **gömülü sistemler** ile **yazılım geliştirme** alanlarında çalışıyorum. Donanım ve yazılımın kesiştiği noktada üretmeyi seviyorum; mikrodenetleyicilerden IoT sistemlerine uzanan projelerle kendimi geliştiriyorum.
 
-🔧 İlgi Alanlarım
-Gömülü sistemler (embedded systems)
-IoT ve sensör tabanlı sistemler
-Gerçek zamanlı sistemler / RTOS
-Yazılım geliştirme
-🛠️ Teknolojiler
+## 🔧 İlgi Alanlarım
+- Gömülü sistemler (embedded systems)
+- IoT ve sensör tabanlı sistemler
+- Gerçek zamanlı sistemler / RTOS
+- Yazılım geliştirme
 
-C C++ Python STM32 ESP32 Arduino FreeRTOS Git Linux
+## 🛠️ Teknolojiler
+`C` `C++` `Python` `STM32` `ESP32` `Arduino` `FreeRTOS` `Git` `Linux`
 
 <!-- Kullanmadığınız teknolojileri silin, kullandığınız başka teknolojileri ekleyin -->
-🚀 Öne Çıkan Projeler
-Proje Adı — Projenin kısa açıklaması (1 cümle)
-Proje Adı — Projenin kısa açıklaması (1 cümle)
-Proje Adı — Projenin kısa açıklaması (1 cümle)
-📫 Bana Ulaşın
-LinkedIn: linkedin.com/in/kullaniciadi
-E-posta: fatihozsat15@gmai.com
 
+## 🚀 Öne Çıkan Projeler
+- **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
+- **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
+- **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
+
+## 📫 Bana Ulaşın
+- LinkedIn: [linkedin.com/in/kullaniciadi](https://linkedin.com/in/kullaniciadi)
+- E-posta: eposta@ornek.com
+
+---
 ⭐️ Yeni mezun bir Mekatronik Mühendisi olarak embedded systems, IoT ve yazılım alanlarında fırsatlara açığım.
