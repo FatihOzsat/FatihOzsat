@@ -14,7 +14,7 @@ Mekatronik Mühendisiyim ve **gömülü sistemler** ile **yazılım geliştirme*
 <!-- Kullanmadığınız teknolojileri silin, kullandığınız başka teknolojileri ekleyin -->
 
 ## 🚀 Öne Çıkan Projeler
-- **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
+- **[Sensor Telemetry Dashboard](https://github.com/FatihOzsat/sensor-telemetry-dashboard)** — Projenin kısa açıklaması (1 cümle)
 - **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
 - **[Proje Adı](proje-linki)** — Projenin kısa açıklaması (1 cümle)
 
